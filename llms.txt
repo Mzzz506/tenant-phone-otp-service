@@ -1,0 +1,19 @@
+# tenant-phone-otp-service
+
+> Tenant-aware phone OTP login with account lifecycle controls and typed Python endpoints.
+
+## What this repository proves
+
+User outcome: Runs a tenant-aware OTP lifecycle with a visible activation and suspension decision.
+Use case: B2B phone OTP login
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc"`
+
+Infrai capabilities used: captcha.verify
+Runnable entry points: see README.md
+Verification sources: `tests/test_phone_login.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
